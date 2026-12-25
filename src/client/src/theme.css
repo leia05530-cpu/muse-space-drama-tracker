@@ -1,0 +1,54 @@
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px; --text-xs--line-height: 16px;
+  --text-sm: 14px; --text-sm--line-height: 20px;
+  --text-base: 16px; --text-base--line-height: 24px;
+  --text-lg: 18px; --text-lg--line-height: 28px;
+  --text-xl: 20px; --text-xl--line-height: 28px;
+  --text-2xl: 24px; --text-2xl--line-height: 32px;
+  --text-3xl: 30px; --text-3xl--line-height: 36px;
+  --text-4xl: 36px; --text-4xl--line-height: 40px;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #eef0f4;
+  --surface: #ffffff;
+  --surface2: #e3e7ef;
+  --ink: #161a26;
+  --text: #1b1f2a;
+  --dim: #68707f;
+  --border: #d8dde7;
+  --accent: #e0452f;
+  --on-accent: #ffffff;
+  --amber: #b97a08;
+  --green: #177a5c;
+  --radius: 14px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface2);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #10131c;
+    --surface: #1a1f2d;
+    --surface2: #232a3d;
+    --ink: #0b0e16;
+    --text: #eef0f6;
+    --dim: #9aa3b5;
+    --border: #2c3449;
+    --accent: #f0563d;
+    --amber: #f2b13d;
+    --green: #3ec79b;
+  }
+}
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+  body { font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+}
+.font-display { font-family: "Songti SC", "Noto Serif SC", "STSong", serif; }
+.ticket-dash { background-image: linear-gradient(to bottom, var(--border) 55%, transparent 45%); background-size: 1px 9px; background-repeat: repeat-y; width: 1px; }

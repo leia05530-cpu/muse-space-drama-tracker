@@ -1,0 +1,25 @@
+{
+  "spec": "1",
+  "name": "追剧更新清单",
+  "version": "1.0.0",
+  "category": "生活",
+  "tags": [
+    "追剧清单",
+    "更新提醒",
+    "观看进度",
+    "片单"
+  ],
+  "summary": "在追剧集进度与下一集更新，今晚看什么",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}
